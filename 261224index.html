@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Seungju Yu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Seungju Yu is a materials scientist at Lawrence Berkeley National Laboratory, interested in data-driven design, energy materials and synthesis science.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10141d);--ink:light-dark(#1b2436,#e9eef7);--soft:light-dark(#5a6579,#a7b2c6);--line:light-dark(#dbe4f1,#2b3548);--blue:light-dark(#2f62b5,#a4c6f7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.in{max-width:940px;margin:auto;padding-inline:max(5vw,18px)}section{padding-block:34px}header+style+section{padding-top:56px}
+h2{font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.015em;margin-bottom:16px;color:var(--blue)}h3{font-size:18px;line-height:1.35;font-weight:700}
+.s{color:var(--soft)}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.sky{overflow-x:clip;background:light-dark(#e8f1fd,#1c2f52);background:linear-gradient(115deg,light-dark(#f1fafc,#16263f),light-dark(#e6f0fd,#1f355e) 55%,light-dark(#e9ebfd,#2f3d74))}
+.sky h1{color:light-dark(#234f9b,#bcd8ff)}.sky,.sky .links a{color:light-dark(#1a2b4a,#e8f0fc)}.sky .links a{text-decoration-color:light-dark(#3f74c9,#8fb6ef);text-decoration-thickness:2px}
+.hello{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(20px,4vw,44px);align-items:center;padding-block:clamp(36px,7vw,84px) 40px}
+h1{font-size:clamp(40px,6vw,56px);line-height:1.05;font-weight:700;letter-spacing:-.03em}
+.hello .line{font-size:clamp(20px,2.4vw,24px);line-height:1.4;margin-top:14px;font-weight:500}.hello p+p{margin-top:14px}
+.links{display:flex;gap:22px;white-space:nowrap;margin-top:18px}.links a{padding:8px 0;font-weight:500}
+#atoms{width:124%;margin:-12%;aspect-ratio:1;display:block;cursor:pointer;touch-action:manipulation}
+@media(max-width:860px){.links{gap:13px;font-size:15px}}
+@media(max-width:700px){.hello{grid-template-columns:minmax(0,1fr)}#atoms{width:322px;max-width:86vw;order:-1;margin:-31px 0 -31px -18px}}
+</style>
+<header class="sky" id="top"><div class="in hello"><div><h1>Seungju Yu</h1>
+<p class="line">I am a materials scientist. I want to understand why materials work, and use that to discover better ones faster.</p>
+<p>I am a postdoctoral researcher at Lawrence Berkeley National Laboratory, working with <a href="https://ceder.berkeley.edu/">Gerbrand Ceder</a>. I received my Ph.D. from Seoul National University, where I worked with <a href="https://energylab.snu.ac.kr/">Kisuk Kang</a> on materials for safer and higher-performing batteries.</p>
+<p>I combine atomistic simulation with experiments, so that what I learn on the computer becomes a real material in the lab.</p>
+<div class="links"><a href="#path">CV</a><a href="#papers" id="gop">All papers</a><a href="https://scholar.google.com/citations?user=iuKioqMAAAAJ">Google Scholar</a><a href="#contact">Contact</a></div></div>
+<canvas id="atoms" role="img" aria-label="Scattered atoms gather into a crystal, come apart, and form a different crystal"></canvas></div></header>
+
+<style>
+.four li{padding:24px 22px 28px;color:light-dark(#1a2b4a,#e8f0fc);background:light-dark(#cfe3fc,#223a64)}.four li:nth-child(2){background:light-dark(#cdeef0,#1d4550)}.four li:nth-child(3){background:light-dark(#dcdefb,#343a6b)}.four li{container-type:inline-size}.four h3{font-size:22px;font-size:min(22px,10.6cqi);letter-spacing:-.01em;white-space:nowrap}
+@media(max-width:860px){.four li{padding-inline:16px}}
+.four{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.four p{margin-top:8px}
+@media(max-width:620px){.four{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="interests"><div class="in"><h2>What I am interested in</h2><ul class="four">
+<li><h3>Data-driven design</h3><p>Using simulation and machine learning to find design rules in materials too complex to work out by hand.</p></li>
+<li><h3>Energy materials</h3><p>Connecting the structure of a material to how it performs in batteries and other devices.</p></li>
+<li><h3>Synthesis science</h3><p>How the way we make a material decides what it becomes, and how to choose the right route on purpose.</p></li></ul></div></section>
+
+<section id="how"><div class="in"><h2>How I work</h2>
+<p>I look for what really controls how a material behaves, and turn it into design rules that others can use. The clearest example is a <a href="https://doi.org/10.1126/science.adg6591">2023 paper in <em>Science</em></a>: I proposed the concept behind it, which explained a confusing family of materials and led to the fastest lithium conductor reported in its structural family at the time.</p></div></section>
+
+<style>
+.r li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:18px;padding:9px 0}.r time{color:light-dark(#4a78c4,#8fb6ef);font-weight:500}
+.r small{display:block;font-size:15.5px;color:var(--soft)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:18px}details>*:last-child{padding-bottom:18px}
+#pub li{padding:9px 0}#pub .s{font-size:15px;line-height:1.5}#pub a{color:inherit;text-decoration-color:var(--line);font-weight:500}#pub b{color:var(--ink)}
+@media(max-width:560px){.r li{grid-template-columns:minmax(0,1fr);gap:0}}
+footer{margin-top:40px;padding-block:40px 48px;background:light-dark(#dbe9fc,#1c2f52);color:light-dark(#1a2b4a,#e8f0fc)}footer p{font-size:19px}footer a{font-weight:500}footer .s{color:light-dark(#4a5a77,#b4c4dd);font-size:16px;margin-top:6px}
+</style>
+<section id="path"><div class="in"><h2>Background</h2><ul class="r">
+<li><time>2025 – now</time><div>Postdoctoral researcher, Lawrence Berkeley National Laboratory<small>With Gerbrand Ceder</small></div></li>
+<li><time>2025</time><div>Postdoctoral researcher, Institute for Rechargeable Battery Innovations, Seoul National University<small>With Kisuk Kang</small></div></li>
+<li><time>2020 – 2025</time><div>Ph.D., Materials Science and Engineering, Seoul National University<small>With Kisuk Kang</small></div></li>
+<li><time>2020</time><div>B.S., Materials Science and Engineering, Seoul National University</div></li></ul></div></section>
+<section id="honors"><div class="in"><h2>Selected awards</h2><ul class="r">
+<li><time>2025</time><div>Battery Division Student Research Award, The Electrochemical Society</div></li>
+<li><time>2025</time><div>Future Innovators Award, Gold Medal, Brain Korea 21</div></li>
+<li><time>2024</time><div>Graduate Student Silver Award, Materials Research Society</div></li>
+<li><time>2024</time><div>Ph.D. fellowship as principal investigator, National Research Foundation of Korea</div></li></ul></div></section>
+<section id="all"><div class="in"><h2>Publications and more</h2>
+<details id="papers"><summary>Publications</summary><ol id="pub"></ol></details>
+<details><summary>Awards</summary><ul class="r" id="aw"></ul></details>
+<details><summary>Conferences</summary><ul class="r" id="tk"></ul></details>
+<details><summary>Patents</summary><ul class="r" id="pt"></ul></details></div></section>
+<footer id="contact"><div class="in"><p>The best way to reach me is <a href="mailto:seungjuyu@lbl.gov">seungjuyu@lbl.gov</a>.</p><p class="s">Building 33, 1 Cyclotron Rd, Berkeley, CA</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,"&amp;");
+// [year, lead author?, title, authors, journal, volume and page, DOI], newest first
+const pubs=[
+[2026,0,"O6-type layered oxides for sustainable high-energy battery cathodes","Seongmin Kang†, Sung-O Park†, Ho-Young Jang†, Youngsin Kim, Hyuk-Joon Kim, Hongjin Ahn, Seungju Yu, Bhargavi Pant, Po-Hua Su, Jonghun Park, Kun-Hee Ko, Youngjun Jeon, Seonwoo Jung, Stefan A. Freunberger, Kisuk Kang*","Nature Sustainability","","10.1038/s41893-026-01987-5"],
+[2026,1,"Unlocking superionic conduction by modulating electrostatic interactions in a zirconium-based trigonal halide solid electrolyte","Joohyeon Noh†, Seungju Yu†, Sunyoung Lee, Wonju Kim, Kyungho Yoon, Sangwook Han, Junhyuk Song, Kyungbae Oh, Chanwoong Park, Daero Won, Geunji Choi, Kangtaek Lee, Kisuk Kang*","EES Batteries","2, 1343","10.1039/d6eb00070c"],
+[2026,1,"Reports from the Frontier: Cation arrangements govern lithium diffusion in disordered solid electrolytes","Seungju Yu, Scott Cushing","The Electrochemical Society Interface","35, 26","10.1149/2.F02262IF"],
+[2025,1,"Metal-organic frameworks for electrolytes and interfaces in rechargeable batteries: from liquid to solid-state systems","Zhe Huang†, Joohyeon Noh†, Seungju Yu†, Yuandong Zeng, Xihan Lin, Songyan Bai*, Kisuk Kang*","Advanced Energy Materials","e02809","10.1002/aenm.202502809"],
+[2025,0,"Oxygen-tuned aluminum-based halide solid electrolytes enabling low-voltage anode compatibility in all-solid-state batteries","Wonju Kim, Sangwook Han, Sunyoung Lee, Jaekyun Yoo, Chanwoong Park, Seungju Yu, Daero Won, Eungyeong Lee, Kun-Hee Ko, Joohyeon Noh, Geunji Choi, Mireu Kim, Kisuk Kang*","Energy & Environmental Science","18, 8039","10.1039/d5ee02411k"],
+[2025,0,"Tuning lithium diffusion by anionic substitution in a trigonal halide superionic conductor","Joohyeon Noh, Mireu Kim, Seungju Yu, Wonju Kim, Jaekyun Yoo, Sunyoung Lee, Sangwook Han, Daero Won, Chanwoong Park, Geunji Choi, Kisuk Kang*","Solid State Ionics","428, 116920","10.1016/j.ssi.2025.116920"],
+[2025,0,"Elucidating lithium-ion diffusion kinetics in cation-disordered rocksalt cathodes","Byungwook Kang†, Jonghun Park†, Byunghoon Kim, Sung-O Park, Jaekyun Yoo, Seungju Yu, Hyuk-Joon Kim, Jun-Hyuk Song, Kisuk Kang*","Energy & Environmental Science","18, 2330","10.1039/d4ee04580g"],
+[2024,0,"Triggering reversible intercalation-conversion combined chemistry for high-energy-density lithium battery cathodes","Jaehoon Heo, Sung-Kyun Jung, Seungju Yu, Sangwook Han, Jaekyun Yoo, Youngsu Kim, Ho-Young Jang, Kisuk Kang*","Advanced Materials","36, 2407754","10.1002/adma.202407754"],
+[2023,1,"Design of a trigonal halide superionic conductor by regulating cation order-disorder","Seungju Yu†, Joohyeon Noh†, Byunghoon Kim, Jun-Hyuk Song, Kyungbae Oh, Jaekyun Yoo, Sunyoung Lee, Sung-O Park, Wonju Kim, Byungwook Kang, Donghyun Kil, Kisuk Kang*","Science","382, 573","10.1126/science.adg6591"],
+[2023,1,"Slab gliding, a hidden factor that induces irreversibility and redox asymmetry of lithium-rich layered oxide cathodes","Jun-Hyuk Song†, Seungju Yu†, Byunghoon Kim, Donggun Eum, Jiung Cho, Ho-Young Jang, Sung-O Park, Jaekyun Yoo, Youngmin Ko, Kyeongsu Lee, Myeong Hwan Lee, Byungwook Kang, Kisuk Kang*","Nature Communications","14, 4149","10.1038/s41467-023-39838-y"],
+[2023,0,"A series of hybrid multifunctional interfaces as artificial SEI layer for realizing dendrite free, and long-life sodium metal anodes","Megala Moorthy, Brindha Moorthy, Bala Krishnan Ganesan, Aditi Saha, Seungju Yu, Do-Hoon Kim, Seungbum Hong, Sangho Park, Kisuk Kang, Ranjith Thangavel*, Yun-Sung Lee*","Advanced Functional Materials","33, 2300135","10.1002/adfm.202300135"],
+[2023,0,"Aging property of halide solid electrolyte at the cathode interface","Wonju Kim†, Joohyeon Noh†, Sunyoung Lee, Kyungho Yoon, Sangwook Han, Seungju Yu, Kun-Hee Ko, Kisuk Kang*","Advanced Materials","35, 2301631","10.1002/adma.202301631"],
+[2023,0,"Effects of cation superstructure ordering on oxygen redox stability in O2-type lithium-rich layered oxides","Donggun Eum, Ho-Young Jang, Byunghoon Kim, Jinkyu Chung, Dokyung Kim, Sung-Pyo Cho, Seok Hyun Song, Seongmin Kang, Seungju Yu, Sung-O Park, Jun-Hyuk Song, Hyungsub Kim, Orapa Tamwattana, Do-Hoon Kim, Jongwoo Lim, Kisuk Kang*","Energy & Environmental Science","16, 673","10.1039/d2ee03527h"],
+[2023,0,"Amorphous iron fluorosulfate as a high-capacity cathode utilizing combined intercalation and conversion reactions with unexpectedly high reversibility","Jaehoon Heo, Sung-Kyun Jung, Insang Hwang, Sung-Pyo Cho, Donggun Eum, Hyeokjun Park, Jun-Hyuk Song, Seungju Yu, Kyungbae Oh, Giyun Kwon, Taehyun Hwang, Kun-Hee Ko, Kisuk Kang*","Nature Energy","8, 30","10.1038/s41560-022-01148-w"],
+[2022,0,"A theoretical framework for oxygen redox chemistry for sustainable batteries","Byunghoon Kim, Jun-Hyuk Song, Donggun Eum, Seungju Yu, Kyungbae Oh, Myeong Hwan Lee, Ho-Young Jang, Kisuk Kang*","Nature Sustainability","5, 708","10.1038/s41893-022-00890-z"]];
+// [year, month, title, detail, link]
+const awards=[[2025,11,"Best Poster Presentation Award","The Korean Electrochemical Society"],[2025,10,"Battery Division Student Research Award","The Electrochemical Society, sponsored by Mercedes-Benz Research & Development"],[2025,1,"Future Innovators Award, Gold Medal","Brain Korea 21"],[2024,9,"Ph.D. fellowship, principal investigator","National Research Foundation of Korea, to February 2025. A new halide superionic conductor for safe and high-energy density rechargeable batteries"],[2024,9,"AI Young Researcher Scholarship","Youlchon"],[2024,6,"Best Graduate Student Award and Best Paper Award","Brain Korea 21"],[2024,4,"Graduate Student Silver Award","Materials Research Society"],[2024,4,"Best Oral Presentation Award","The Korean Ceramic Society"],[2019,3,"Shinyang Cultural Foundation Scholarship",""]];
+const talks=[[2025,10,"Electrochemical Society Fall Meeting","Invited talk, Chicago"],[2025,5,"Electrochemical Society Spring Meeting","Poster, Montreal"],[2025,4,"Korean Electrochemical Society Spring Meeting","Poster, Jeju"],[2024,10,"Korean Ceramic Society Fall Meeting","Poster, Seoul"],[2024,6,"22nd International Meeting on Lithium Batteries","Poster, Hong Kong"],[2024,4,"Materials Research Society Spring Meeting","Talk, Seattle"],[2024,4,"Korean Ceramic Society Spring Meeting","Talk, Seoul"],[2023,10,"Korean Ceramic Society Fall Meeting","Poster, Seoul"],[2023,9,"20th International Microscopy Congress","Talk, Busan"]];
+const patents=[[2026,3,"Method for designing composition of layered structure of LYC compound and recording medium comprising same","US 2026/0080981 A1, pending","https://patents.google.com/patent/US20260080981A1/en"],[2026,1,"Solid electrolyte comprising halide, preparation method thereof and secondary battery comprising the same","US 2026/0018659 A1, pending","https://patents.google.com/patent/US20260018659A1/en"]];
+const mon="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+$("pub").innerHTML=pubs.map(([y,l,t,a,j,v,d])=>`<li><a href="https://doi.org/${d}">${t}</a><div class="s">${a.replace(/Seungju Yu†?/,"<b>$&</b>")}<br><em>${esc(j)}</em>${v?" "+v:""}, ${y}</div></li>`).join("");
+const rows=(id,a)=>$(id).innerHTML=a.map(([y,m,t,s,u])=>`<li><time>${mon[m-1]} ${y}</time><div>${u?`<a href="${u}">${t}</a>`:t}<small>${esc(s)}</small></div></li>`).join("");
+rows("aw",awards);rows("tk",talks);rows("pt",patents);
+// Opening animation: atoms grow from disorder into a crystal, melt, and grow into the next one
+const cv=$("atoms"),cx=cv.getContext("2d"),NA=44,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const near=(a,n)=>a.sort((p,q)=>Math.hypot(...p)-Math.hypot(...q)).slice(0,n),span=[-4,-3,-2,-1,0,1,2,3,4];
+const grid=f=>{const o=[];for(const i of span)for(const j of span)for(const k of span){const v=f(i,j,k);if(v)o.push(v)}return o},c0=.13;
+// each entry gives the sites of the two kinds of atom, off-center so that no two sites tie
+const made=[
+ [grid((i,j,k)=>(i+j+k)%2==0&&[i+c0,j+c0*1.7,k-c0]),grid((i,j,k)=>(i+j+k)%2!=0&&[i+c0,j+c0*1.7,k-c0])],
+ [grid((i,j,k)=>[i+j/2+k*.5+c0,j*.866+k*.289+c0,k*1.5]),grid((i,j,k)=>[i+j/2+k*.5+.5+c0,j*.866+k*.289+.289+c0,k*1.5+.62])],
+ [grid((i,j,k)=>[i*1.15+c0,j*1.15-c0,k*1.15+c0*1.5]),grid((i,j,k)=>[(i+.5)*1.15+c0,(j+.5)*1.15-c0,(k+.5)*1.15+c0*1.5])],
+ [grid((i,j,k)=>(i+j+k)%2==0&&[i+c0,j-c0,k+c0*1.4]),grid((i,j,k)=>(i+j+k)%2==0&&[i+.5+c0,j+.5-c0,k+.5+c0*1.4])]
+].map(([a,b])=>{a=near(a,NA);b=near(b,NA);const all=a.concat(b),R=Math.max(...all.map(p=>Math.hypot(...p)));let d=9;
+ for(const p of a)for(const q of b)d=Math.min(d,Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2]));const bond=[];
+ a.forEach((p,i)=>b.forEach((q,j)=>{if(Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])<d*1.08)bond.push([i,NA+j])}));
+ return{at:all.map(p=>p.map(v=>v/R)),r:all.map(p=>Math.hypot(...p)/R),bond}});
+const loose=[...Array(NA*2)].map(()=>{const u=Math.random()*2-1,a=Math.random()*6.283,q=.35+.75*Math.cbrt(Math.random()),w=Math.sqrt(1-u*u);return{p:[q*w*Math.cos(a),q*w*Math.sin(a),q*u],s:Math.random()*6.283}});
+let now=0,clock=2.6,spin=.5,D=0,K=1,run=false,prev=0,ball=[];const LONG=9.5,ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
+const order=r=>clock<6.2?ease(clock/2.4*1.7-r*.7):1-ease((clock-6.2)/1.9*1.5-(1-r)*.5); // grows from the middle, melts from the edge
+const paintBall=(a,b,c)=>{const e=document.createElement("canvas"),g=e.getContext("2d");e.width=e.height=96;const m=g.createRadialGradient(34,30,3,48,48,47);m.addColorStop(0,a);m.addColorStop(.45,b);m.addColorStop(1,c);g.fillStyle=m;g.beginPath();g.arc(48,48,47,0,7);g.fill();return e};
+ball=[paintBall("#e3efff","#6f9fe6","#3c68b4"),paintBall("#ffffff","#f3f7fd","#a9bfdf")];
+function draw(T){const m=made[now],cs=Math.cos(spin),sn=Math.sin(spin),ct=.92,st=.39,o=m.r.map(order);
+ const q=m.at.map((t,i)=>{const l=loose[i],k=o[i],w=(1-k)*.09,p=[0,1,2].map(n=>l.p[n]*(1-k)+t[n]*k*1.12+w*Math.sin(T*.9+l.s+n*2.1)),x=p[0]*cs-p[1]*sn,y=p[0]*sn+p[1]*cs,z=y*ct-p[2]*st,f=1/(1+z*.22);return[D/2+x*D*.3266*f,D/2-(p[2]*ct+y*st)*D*.3266*f,z,f]});
+ cx.setTransform(K,0,0,K,0,0);cx.clearRect(0,0,D,D);
+ const list=q.map((v,i)=>[v[2],i,-1]);for(const [i,j] of m.bond){const k=Math.min(o[i],o[j]);if(k>.8)list.push([(q[i][2]+q[j][2])/2+.02,i,j,(k-.8)*5])}
+ list.sort((a,b)=>b[0]-a[0]);cx.lineCap="round";
+ for(const [z,i,j,k] of list){const a=.5+.5*Math.max(0,Math.min(1,(1-z)/1.7)),v=q[i];if(j>=0){cx.globalAlpha=k*a*.9;cx.strokeStyle="#95aac8";cx.lineWidth=D*.00565*v[3];cx.beginPath();cx.moveTo(v[0],v[1]);cx.lineTo(q[j][0],q[j][1]);cx.stroke()}
+  else{const R=D*(i<NA?.0242:.0306)*v[3];cx.globalAlpha=a;cx.drawImage(ball[i<NA?0:1],v[0]-R,v[1]-R,R*2,R*2)}}
+ cx.globalAlpha=1}
+function tick(T){if(!run)return;const dt=Math.min(.05,(T-prev)/1000);prev=T;clock+=dt;spin+=dt*.22;if(clock>LONG-1){clock=0;now=(now+1)%made.length}draw(T/1000);requestAnimationFrame(tick)}
+const fit=new ResizeObserver(()=>{K=Math.min(2,devicePixelRatio||1);D=cv.clientWidth;cv.width=cv.height=D*K;draw(prev/1000)});fit.observe(cv);
+cv.onclick=()=>{if(still){now=(now+1)%made.length;draw(0)}else if(clock<6.2)clock=6.2};
+if(still)clock=5;else{const see=new IntersectionObserver(([e])=>{const w=run;run=e.isIntersecting;if(run&&!w){prev=performance.now();requestAnimationFrame(tick)}});see.observe(cv)}
+$("gop").onclick=()=>{$("papers").open=true};
+}
+</script></body></html>
