@@ -52,7 +52,7 @@ h1{font-size:clamp(40px,6vw,56px);line-height:1.05;font-weight:700;letter-spacin
 .r li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:18px;padding:9px 0}.r time{color:light-dark(#4a78c4,#8fb6ef);font-weight:500}
 .r small{display:block;font-size:15.5px;color:var(--soft)}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:18px}details>*:last-child{padding-bottom:18px}
-#pub li{padding:9px 0}#pub .s{font-size:15px;line-height:1.5}#pub a{color:inherit;text-decoration-color:var(--line);font-weight:500}#pub b{color:var(--ink)}
+#pub h3{color:var(--blue);margin:26px 0 4px}#pub h3:first-child{margin-top:4px}#pub li{padding:9px 0}#pub .s{font-size:15px;line-height:1.5}#pub a{color:inherit;text-decoration-color:var(--line);font-weight:500}#pub b{color:var(--ink)}
 @media(max-width:560px){.r li{grid-template-columns:minmax(0,1fr);gap:0}}
 footer{margin-top:40px;padding-block:40px 48px;background:light-dark(#dbe9fc,#1c2f52);color:light-dark(#1a2b4a,#e8f0fc)}footer p{font-size:19px}footer a{font-weight:500}footer .s{color:light-dark(#4a5a77,#b4c4dd);font-size:16px;margin-top:6px}
 </style>
@@ -60,14 +60,14 @@ footer{margin-top:40px;padding-block:40px 48px;background:light-dark(#dbe9fc,#1c
 <li><time>2025 – now</time><div>Postdoctoral researcher, Lawrence Berkeley National Laboratory<small>With Gerbrand Ceder</small></div></li>
 <li><time>2025</time><div>Postdoctoral researcher, Institute for Rechargeable Battery Innovations, Seoul National University<small>With Kisuk Kang</small></div></li>
 <li><time>2020 – 2025</time><div>Ph.D., Materials Science and Engineering, Seoul National University<small>With Kisuk Kang</small></div></li>
-<li><time>2020</time><div>B.S., Materials Science and Engineering, Seoul National University</div></li></ul></div></section>
+<li><time>2014 – 2020</time><div>B.S., Materials Science and Engineering, Seoul National University</div></li></ul></div></section>
 <section id="honors"><div class="in"><h2>Selected awards</h2><ul class="r">
 <li><time>2025</time><div>Battery Division Student Research Award, The Electrochemical Society</div></li>
 <li><time>2025</time><div>Future Innovators Award, Gold Medal, Brain Korea 21</div></li>
 <li><time>2024</time><div>Graduate Student Silver Award, Materials Research Society</div></li>
 <li><time>2024</time><div>Ph.D. fellowship as principal investigator, National Research Foundation of Korea</div></li></ul></div></section>
 <section id="all"><div class="in"><h2>Publications and more</h2>
-<details id="papers"><summary>Publications</summary><ol id="pub"></ol></details>
+<details id="papers"><summary>Publications</summary><div id="pub"></div></details>
 <details><summary>Awards</summary><ul class="r" id="aw"></ul></details>
 <details><summary>Conferences</summary><ul class="r" id="tk"></ul></details>
 <details><summary>Patents</summary><ul class="r" id="pt"></ul></details></div></section>
@@ -98,7 +98,11 @@ const awards=[[2025,11,"Best Poster Presentation Award","The Korean Electrochemi
 const talks=[[2025,10,"Electrochemical Society Fall Meeting","Invited talk, Chicago"],[2025,5,"Electrochemical Society Spring Meeting","Poster, Montreal"],[2025,4,"Korean Electrochemical Society Spring Meeting","Poster, Jeju"],[2024,10,"Korean Ceramic Society Fall Meeting","Poster, Seoul"],[2024,6,"22nd International Meeting on Lithium Batteries","Poster, Hong Kong"],[2024,4,"Materials Research Society Spring Meeting","Talk, Seattle"],[2024,4,"Korean Ceramic Society Spring Meeting","Talk, Seoul"],[2023,10,"Korean Ceramic Society Fall Meeting","Poster, Seoul"],[2023,9,"20th International Microscopy Congress","Talk, Busan"]];
 const patents=[[2026,3,"Method for designing composition of layered structure of LYC compound and recording medium comprising same","US 2026/0080981 A1, pending","https://patents.google.com/patent/US20260080981A1/en"],[2026,1,"Solid electrolyte comprising halide, preparation method thereof and secondary battery comprising the same","US 2026/0018659 A1, pending","https://patents.google.com/patent/US20260018659A1/en"]];
 const mon="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
-$("pub").innerHTML=pubs.map(([y,l,t,a,j,v,d])=>`<li><a href="https://doi.org/${d}">${t}</a><div class="s">${a.replace(/Seungju Yu†?/,"<b>$&</b>")}<br><em>${esc(j)}</em>${v?" "+v:""}, ${y}</div></li>`).join("");
+const item=([y,l,t,a,j,v,d])=>`<li><a href="https://doi.org/${d}">${t}</a><div class="s">${a.replace(/Seungju Yu†?/,"<b>$&</b>")}<br><em>${esc(j)}</em>${v?" "+v:""}, ${y}</div></li>`;
+// selected papers by DOI, in display order; the year lists below hold every paper
+const selected=["10.1126/science.adg6591","10.1038/s41467-023-39838-y","10.1039/d6eb00070c","10.1002/aenm.202502809"].map(d=>pubs.find(p=>p[6]===d));
+const group=(h,a)=>`<h3>${h}</h3><ul class="pl">${a.map(item).join("")}</ul>`;
+$("pub").innerHTML=group("Selected publications",selected)+[...new Set(pubs.map(p=>p[0]))].map(y=>group(y,pubs.filter(p=>p[0]===y))).join("");
 const rows=(id,a)=>$(id).innerHTML=a.map(([y,m,t,s,u])=>`<li><time>${mon[m-1]} ${y}</time><div>${u?`<a href="${u}">${t}</a>`:t}<small>${esc(s)}</small></div></li>`).join("");
 rows("aw",awards);rows("tk",talks);rows("pt",patents);
 // Opening animation: atoms grow from disorder into a crystal, melt, and grow into the next one
